@@ -1,0 +1,2 @@
+"Model","Accuracy","Precision","Recall","F1_Score","AUC"
+"Naive_Bayes",0.8711,0.9294,0.9297,0.9295,0.7948

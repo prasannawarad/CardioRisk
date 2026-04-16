@@ -1,0 +1,31 @@
+# R project artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# R environment and package cache
+renv/library/
+renv/local/
+renv/staging/
+packrat/lib/
+packrat/src/
+
+# Generated outputs (tracked separately if needed)
+outputs/plots/*.png
+outputs/plots/*.pdf
+outputs/plots/*.svg
+
+# Large data files — add to Git LFS or keep local
+data/*.csv
+data/*.xlsx
+data/*.rds
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / intermediate files
+*.tmp
+*.log
